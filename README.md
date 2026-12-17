@@ -6,7 +6,7 @@
     </a>
 </p>
 
-### About me
+### About
 
 Hi there! I'm Jordan Santos!
 
@@ -14,12 +14,14 @@ Hi there! I'm Jordan Santos!
 
 #### Main Stack
 <p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="35" title="PHP" alt="PHP" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="35" title="Java" alt="Java" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="35" title="Spring" alt="Spring" />
 </p>
 
 #### Database
 <p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="35" title="MySQL" alt="MySQL" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="35" title="PostgreSQL" alt="PostgreSQL" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="35" title="SQL Server" alt="SQL Server" />
 </p>
